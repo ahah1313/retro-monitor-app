@@ -1,0 +1,31 @@
+{
+  "name": "retro-monitor-memo",
+  "version": "1.0.0",
+  "description": "Retro monitor always-on-top memo",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:mac": "electron-builder --mac --dir",
+    "build:win": "electron-builder --win --dir"
+  },
+  "build": {
+    "appId": "com.mo.retro-monitor",
+    "productName": "RetroMemo",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [{ "target": "dir", "arch": ["x64", "arm64"] }]
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "node_modules/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}

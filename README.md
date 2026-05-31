@@ -8,6 +8,18 @@ An always-on-top memo app with a retro CRT monitor design. A robot with attitude
 
 ---
 
+## Screenshots
+
+| Boot | Main (GREEN) | AMBER | ICE |
+|---|---|---|---|
+| ![boot](assets/boot.png) | ![main](assets/main.png) | ![amber](assets/amber.png) | ![ice](assets/ice.png) |
+
+| Sleep mode | Pac-Man prank | Degauss prank |
+|---|---|---|
+| ![sleep](assets/sleep.png) | ![pacman](assets/pacman.png) | ![degauss](assets/Degauss.png) |
+
+---
+
 ## Install & Run
 
 ```bash

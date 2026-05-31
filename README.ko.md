@@ -8,6 +8,18 @@
 
 ---
 
+## 스크린샷
+
+| 부팅 | 기본 화면 (GREEN) | AMBER | ICE |
+|---|---|---|---|
+| ![boot](assets/boot.png) | ![main](assets/main.png) | ![amber](assets/amber.png) | ![ice](assets/ice.png) |
+
+| 수면 모드 | 팩맨 장난 | 디가우스 장난 |
+|---|---|---|
+| ![sleep](assets/sleep.png) | ![pacman](assets/pacman.png) | ![degauss](assets/Degauss.png) |
+
+---
+
 ## 설치 & 실행
 
 ```bash
